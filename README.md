@@ -13,7 +13,7 @@ This portfolio demonstrates my coursework, projects, and interests using HTML, C
 
 ## Build and Preview Instructions
 
-Node.js version: INSERT_VERSION_HERE
+Node.js version: v22.14.0
 
 Install dependencies:
 
