@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andrew Santiago's student portfolio at UC San Diego.">
+
+    <link rel="help" href="/experiments/">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/theme.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>{{ title }}</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
+            <a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About</a>
+            <a href="/work/" {% if page.url == "/work/" %}aria-current="page"{% endif %}>Coursework</a>
+            <a href="/interests/" {% if page.url == "/interests/" %}aria-current="page"{% endif %}>Interests</a>
+            <a href="/experiments/" {% if page.url == "/experiments/" %}aria-current="page"{% endif %}>Experiments</a>
+            <a href="/form-no-js/" {% if page.url == "/form-no-js/" %}aria-current="page"{% endif %}>Contact Form</a>
+            <a href="/form-with-js/" {% if page.url == "/form-with-js/" %}aria-current="page"{% endif %}>Contact Form (JS)</a>
+        </nav>
+
+        <button type="button" id="theme-toggle" hidden>
+            Switch to Dark Mode
+        </button>
+    </header>
+
+    <main>
+        {{ content | safe }}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Andrew Santiago | Portfolio HW6 | <a href="/contact/">Contact me</a></p>
+    </footer>
+</body>
+</html>
