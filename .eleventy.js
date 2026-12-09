@@ -5,6 +5,7 @@ module.exports = function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/fact-panel.js");
     eleventyConfig.addPassthroughCopy("src/form.js");
     eleventyConfig.addPassthroughCopy("src/theme.js");
+    eleventyConfig.addPassthroughCopy("src/github-panel.js");
 
     return {
         dir: {

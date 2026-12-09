@@ -24,6 +24,67 @@ eleventyComputed:
         {% endfor %}
     </ul>
 
+    {% if project.slug == "personal-portfolio" %}
+    <section>
+        <h2>Project Repository</h2>
+
+        <p>
+            View live information about this project's GitHub
+            repository, including its primary programming
+            language, default branch, and last code push.
+        </p>
+
+        <button type="button" id="github-mode-toggle" hidden>
+            Switch to Compact Mode
+        </button>
+
+        <github-panel mode="expanded"></github-panel>
+
+        <noscript>
+            <p>
+                Enable JavaScript to view live repository information.
+                You can also
+                <a href="https://github.com/AndrewOnline69/cse13b-HW6">
+                    view the repository directly on GitHub.
+                </a>
+            </p>
+        </noscript>
+
+        <script src="/github-panel.js" defer></script>
+
+        <script>
+            const panel = document.querySelector("github-panel");
+            const toggle = document.getElementById("github-mode-toggle");
+
+            let mode = localStorage.getItem("github-panel-mode");
+
+            if (mode !== "compact" && mode !== "expanded") {
+                mode = "expanded";
+            }
+
+            function applyMode() {
+                panel.setAttribute("mode", mode);
+
+                toggle.textContent = mode === "expanded"
+                    ? "Switch to Compact Mode"
+                    : "Switch to Expanded Mode";
+            }
+
+            applyMode();
+            toggle.hidden = false;
+
+            toggle.addEventListener("click", () => {
+                mode = mode === "expanded"
+                    ? "compact"
+                    : "expanded";
+
+                localStorage.setItem("github-panel-mode", mode);
+                applyMode();
+            });
+        </script>
+    </section>
+    {% endif %}
+
     <p>
         <a href="/work/">Back to Coursework and Projects</a>
     </p>
