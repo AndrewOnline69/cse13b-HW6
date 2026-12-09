@@ -1,0 +1,30 @@
+---
+layout: base.njk
+pagination:
+    data: projects
+    size: 1
+    alias: project
+permalink: "/work/{{ project.slug }}/index.html"
+eleventyComputed:
+    title: "{{ project.title }}"
+---
+
+<article>
+    <h2>Project Overview</h2>
+
+    <p><strong>Course:</strong> {{ project.course }}</p>
+
+    <p>{{ project.description }}</p>
+
+    <h2>Skills Used</h2>
+
+    <ul>
+        {% for skill in project.skills %}
+        <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+    <p>
+        <a href="/work/">Back to Coursework and Projects</a>
+    </p>
+</article>

@@ -1,0 +1,41 @@
+[
+    {
+        "title": "CSE 141L Processor",
+        "slug": "tricore-9",
+        "course": "CSE 141L",
+        "summary": "A custom processor called TriCore-9.",
+        "description": "For CSE 141L, I worked on a custom processor called TriCore-9. The project involved connecting computer architecture concepts with a processor implementation.",
+        "skills": [
+            "Computer Architecture",
+            "Digital Logic",
+            "Processor Design"
+        ]
+    },
+    {
+        "title": "CSE 110 Web Game",
+        "slug": "web-game",
+        "course": "CSE 110",
+        "summary": "A browser-based game involving probability and chance.",
+        "description": "For CSE 110, I worked on a basic web game. The game involves concepts of probability and chance while also teaching new topics. This project provided an opportunity to apply software engineering concepts to a browser-based application.",
+        "skills": [
+            "Software Engineering",
+            "Web Development",
+            "Game Design"
+        ]
+    },
+    {
+        "title": "CSE 134B Personal Portfolio",
+        "slug": "personal-portfolio",
+        "course": "CSE 134B",
+        "summary": "A responsive personal portfolio built using modern web technologies.",
+        "description": "For CSE 134B, I developed a personal portfolio using semantic HTML, CSS, JavaScript, Web Components, and Eleventy. The website introduces my background, coursework, and interests while demonstrating accessibility, responsive design, and static site generation.",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Web Components",
+            "Accessibility",
+            "Static Site Generation"
+        ]
+    }
+]

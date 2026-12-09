@@ -12,39 +12,16 @@ title: Coursework and Projects
     </p>
 </section>
 
-<article>
-    <h2>CSE 141L Processor</h2>
-    <p>
-        For CSE 141L, I worked on a custom processor called
-        <strong>TriCore-9</strong>. The project involved
-        connecting computer architecture concepts with a
-        processor implementation. This allowed me to put
-        my knowledge of logic gates and programming to the
-        test.
-    </p>
-</article>
+<section>
+    <h2>My Projects</h2>
 
-<article>
-    <h2>CSE 110 Web Game</h2>
-    <p>
-        For CSE 110, I worked on a basic web game. The game involves
-        the concepts of probability and chance, while also teaching new
-        topics. This project provided an opportunity to apply software engineering
-        concepts to a browser-based application.
-    </p>
-</article>
-
-<project-card>
+    {% for project in projects %}
     <article>
-        <h2>CSE 134B Website</h2>
-        <p>
-            For CSE 134B, I am building this personal portfolio
-            using <em>semantic HTML</em>. I planned the site with
-            a fictional visitor persona, a site diagram, and
-            low-fidelity wireframes.
-            The website introduces my background, coursework,
-            and interests while giving me practice organizing
-            content with meaningful HTML elements.
-        </p>
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.summary }}</p>
+        <a href="/work/{{ project.slug }}/">
+            Learn more about {{ project.title }}
+        </a>
     </article>
-</project-card>
+    {% endfor %}
+</section>
